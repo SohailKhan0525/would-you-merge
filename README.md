@@ -120,13 +120,13 @@ _24 katas · 14 Python · 10 JavaScript_
 <!-- KATAS:END -->
 
 <!-- FEATURED:START -->
-### 🎯 Kata of the week: [03 · The discount that wouldn't be zero](katas/03-zero-is-falsy/)
+### 🎯 Kata of the week: [04 · The log that remembers everything](katas/04-mutable-default/)
 
 `python` · 🧠 `logic` · level ★☆☆
 
-> 🤖 **The prompt:** "Return the discount percentage for a customer. Use 10% if they don't have a custom one."
+> 🤖 **The prompt:** "Add a helper that records an audit event, optionally into an existing log list."
 
-**Would you merge it?** [Open the kata →](katas/03-zero-is-falsy/)
+**Would you merge it?** [Open the kata →](katas/04-mutable-default/)
 <!-- FEATURED:END -->
 
 ## Share your score
