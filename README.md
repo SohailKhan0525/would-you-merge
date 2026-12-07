@@ -120,13 +120,13 @@ _24 katas · 14 Python · 10 JavaScript_
 <!-- KATAS:END -->
 
 <!-- FEATURED:START -->
-### 🎯 Kata of the week: [04 · The log that remembers everything](katas/04-mutable-default/)
+### 🎯 Kata of the week: [05 · Ten is smaller than nine](katas/05-default-sort/)
 
-`python` · 🧠 `logic` · level ★☆☆
+`javascript` · 🧠 `logic` · level ★☆☆
 
-> 🤖 **The prompt:** "Add a helper that records an audit event, optionally into an existing log list."
+> 🤖 **The prompt:** "Return the three highest scores."
 
-**Would you merge it?** [Open the kata →](katas/04-mutable-default/)
+**Would you merge it?** [Open the kata →](katas/05-default-sort/)
 <!-- FEATURED:END -->
 
 ## Share your score
